@@ -1,0 +1,16 @@
+# T-001 merges create-next-app's .gitignore into this file; keep these lines.
+node_modules/
+.next/
+out/
+coverage/
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+
+# local only: third-party reference media, generated assets, sample renders
+docs/reference/
+public/vendor/
+.samples/
+playwright-report/
+test-results/
